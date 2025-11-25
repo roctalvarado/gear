@@ -1,0 +1,7 @@
+.valid-input {
+    border-color: #28a745 !important;
+}
+
+.invalid-input {
+    border-color: #dc3545 !important;
+}
